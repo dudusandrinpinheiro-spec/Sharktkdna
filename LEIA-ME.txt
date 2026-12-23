@@ -1,0 +1,32 @@
+SHARRK TRAINING — VERSÃO RECONSTRUÍDA
+====================================
+
+CORREÇÃO PRINCIPAL: PROGRESSO
+- Fonte única de verdade em workoutProgress(session).
+- Exercício só conta como concluído quando TODAS as séries estiverem marcadas.
+- 0/3 = 0%, 1/3 = 33%, 2/3 = 67%, 3/3 = 100%.
+- Estados: CINZA (idle), ROXO (active), VERDE (done).
+- Botões: COMEÇAR / CONTINUAR / FEITO.
+- Progresso persiste em localStorage após sair, recarregar e retomar.
+- Desmarcar série recalcula o percentual corretamente.
+- Finalização manual avisa se houver exercícios pendentes.
+
+IDENTIDADE VISUAL
+- Roxo #6C3F98, verde #66BC45, fundo preto, cartões arredondados, textura sutil.
+
+FUNCIONALIDADES PRESERVADAS
+- Musculação, cárdio com GPS/mapa escuro e satélite, detector corporal com MediaPipe,
+  sessão extra, histórico, evolução, backup JSON, PWA.
+
+PWA
+- manifest.json com nome SHARRK TRAINING.
+- sw.js com cache sharrk-v6 e limpeza de caches antigos.
+
+PUBLICAÇÃO NO GITHUB PAGES
+1. Envie todos os arquivos para a raiz do repositório.
+2. Settings > Pages > branch main / root.
+3. Abra em HTTPS no Chrome Android e instale como PWA.
+
+OBSERVAÇÃO HONESTA
+- A lógica de progresso foi revisada e testada logicamente (0/3, 1/3, 2/3, 3/3, desmarcação).
+- Não foi possível executar teste funcional em aparelho Android físico neste ambiente.
